@@ -1,5 +1,7 @@
 Name: Jinja
 URL: https://github.com/pallets/jinja/archive/2.7.1.tar.gz
+License: BSD
+License File: LICENSE
 Description:
 
 Jinja2 is a template engine written in pure Python. It provides a Django
