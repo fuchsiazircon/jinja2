@@ -16,6 +16,24 @@
       "message": "Seems like a good start.  We can always choose to re-organize later.\n\nAny guidance on transitive py_library deps?\n\nPossible name improvements?:\npy_srcs.gni",
       "revId": "f72e56b6b2d0290b55626bffa0c52de27939d9da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d0967df_a1b5aaa9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2021-03-03T21:25:17Z",
+      "side": 1,
+      "message": "I like py_srcs.gni, changed!\n\nOn transitive py_library, I think one option is for the library to collect all of them in a big array. e.g. `big_lib_a_srcs \u003d [a.py] + transitive_dep_1_srcs + transitive_dep_2_srcs`, although we don\u0027t have a way to guarantee this practice in gn. Good news is that we only have 2 cases in tree, both are really simple.",
+      "parentUuid": "5680479c_311e2081",
+      "revId": "f72e56b6b2d0290b55626bffa0c52de27939d9da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
