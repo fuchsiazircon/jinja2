@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5680479c_311e2081",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 55804
+      },
+      "writtenOn": "2021-03-03T20:16:49Z",
+      "side": 1,
+      "message": "Seems like a good start.  We can always choose to re-organize later.\n\nAny guidance on transitive py_library deps?\n\nPossible name improvements?:\npy_srcs.gni",
+      "revId": "f72e56b6b2d0290b55626bffa0c52de27939d9da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
