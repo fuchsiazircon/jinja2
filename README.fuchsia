@@ -11,3 +11,4 @@ sandboxed environment.
 Local Modifications:
 Added README.fuchsia.
 Added py_srcs.gni.
+Added BUILD.gn.
