@@ -34,6 +34,24 @@
       "parentUuid": "ad5d1ce9_f0c69795",
       "revId": "f9ca9d04c87166270e5aac0f028b4f19e3ae503a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c2b36ef_b6e35d23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18689
+      },
+      "writtenOn": "2021-06-01T18:25:30Z",
+      "side": 1,
+      "message": "FFX does use jinja for the python code generation of plugins - so I guess that qualifies us (or maybe me at least).",
+      "parentUuid": "c1f98f14_3d45f6d8",
+      "revId": "f9ca9d04c87166270e5aac0f028b4f19e3ae503a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
