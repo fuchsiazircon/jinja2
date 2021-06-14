@@ -160,6 +160,24 @@
       "parentUuid": "85142324_ceb9ee11",
       "revId": "f9ca9d04c87166270e5aac0f028b4f19e3ae503a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6e103f6_fdc02008",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48504
+      },
+      "writtenOn": "2021-06-14T14:45:04Z",
+      "side": 1,
+      "message": "alrighty, ready for your lgtm",
+      "parentUuid": "09ce1388_282c6ace",
+      "revId": "f9ca9d04c87166270e5aac0f028b4f19e3ae503a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
