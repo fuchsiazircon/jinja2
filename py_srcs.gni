@@ -4,8 +4,8 @@
 # builds.
 third_party_jinja2_srcs = [
   "__init__.py",
-  "_compat.py",
-  "_stringdefs.py",
+  "_identifier.py",
+  "async_utils.py",
   "bccache.py",
   "compiler.py",
   "constants.py",
@@ -15,8 +15,11 @@ third_party_jinja2_srcs = [
   "exceptions.py",
   "ext.py",
   "filters.py",
+  "idtracking.py",
   "lexer.py",
   "loaders.py",
+  "meta.py",
+  "nativetypes.py",
   "nodes.py",
   "optimizer.py",
   "parser.py",
